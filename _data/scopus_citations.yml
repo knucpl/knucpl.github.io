@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-23'
+  last_updated: '2026-11-25'
 papers:
   10.1002/qj.4988:
     citations: 4
@@ -74,7 +74,7 @@ papers:
     scopus_id: '85110851757'
     url: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85110851757&origin=inward
   10.3390/rs13193860:
-    citations: 15
+    citations: 16
     scopus_id: '85116208242'
     url: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85116208242&origin=inward
   10.3390/rs14153820:
@@ -90,7 +90,7 @@ papers:
     scopus_id: '85208485282'
     url: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85208485282&origin=inward
   10.3390/rs17050939:
-    citations: 6
+    citations: 7
     scopus_id: '86000598739'
     url: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=86000598739&origin=inward
   10.5194/acp-20-14491-2020:
