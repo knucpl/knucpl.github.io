@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-16'
+  last_updated: '2026-11-30'
 papers:
   XJq_DsgAAAAJ:-f6ydRqryjwC:
     citations: 17
@@ -10,7 +10,7 @@ papers:
     title: A Fuzzy-Logic-Based Approach for Eliminating Interference Lines in Micro Rain Radar (MRR-2)
     year: '2024'
   XJq_DsgAAAAJ:2osOgNQ5qMEC:
-    citations: 55
+    citations: 56
     title: Impacts of Topography on Airflow and Precipitation in the Pyeongchang Area Seen from Multiple-Doppler Radar Observations
     year: '2018'
   XJq_DsgAAAAJ:35N4QoGY0k4C:
@@ -30,7 +30,7 @@ papers:
     title: Impact of Prognostic Graupel Density on Simulated Precipitating Convections
     year: '2024'
   XJq_DsgAAAAJ:70eg2SAEIzsC:
-    citations: 11
+    citations: 12
     title: Supervised Learning-Based Prediction of Lightning Probability in the Warm Season
     year: '2024'
   XJq_DsgAAAAJ:8k81kl-MbHgC:
@@ -166,7 +166,7 @@ papers:
     title: "The Challenges of Micro-Nowcasting and the Women\u2019s Slope Style Event at the PyeongChang 2018 Olympic Winter Games"
     year: '2023'
   XJq_DsgAAAAJ:cFHS6HbyZ2cC:
-    citations: 2
+    citations: 3
     title: Association between upstream conditions and the intensity of orographic precipitation in the main mountain ranges of South Korea
     year: '2025'
   XJq_DsgAAAAJ:d1gkVwhDpl0C:
@@ -182,7 +182,7 @@ papers:
     title: "Simulated microphysical properties of winter storms from bulk-type microphysics schemes and their evaluation in the Weather Research and Forecasting (v4. 1.3) model during the \u2026"
     year: '2022'
   XJq_DsgAAAAJ:e5wmG9Sq2KIC:
-    citations: 19
+    citations: 20
     title: High-resolution 3D winds derived from a modified WISSDOM synthesis scheme using multiple Doppler lidars and observations
     year: '2023'
   XJq_DsgAAAAJ:eQOLeE2rZwMC:
@@ -222,7 +222,7 @@ papers:
     title: 'Estimating the snow density using collocated Parsivel and Micro-Rain Radar measurements: a preliminary study from ICE-POP 2017/2018'
     year: '2024'
   XJq_DsgAAAAJ:mVmsd5A6BfQC:
-    citations: 16
+    citations: 17
     title: Revision of WDM7 Microphysics Scheme and Evaluation for Precipitating Convection over the Korean Peninsula
     year: '2021'
   XJq_DsgAAAAJ:ns9cj8rnVeAC:
@@ -246,7 +246,7 @@ papers:
     title: The Influence of riming on snow density using ground-based measurement during ICE-POP 2018
     year: '2020'
   XJq_DsgAAAAJ:rO6llkc54NcC:
-    citations: 4
+    citations: 5
     title: "A radar\u2010based investigation of precipitation growth and decay in South Korea"
     year: '2025'
   XJq_DsgAAAAJ:roLk4NBRz8UC:
