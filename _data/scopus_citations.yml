@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-11-25'
+  last_updated: '2026-12-04'
 papers:
   10.1002/qj.4988:
-    citations: 4
+    citations: 5
     scopus_id: '105002471718'
     url: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105002471718&origin=inward
   10.1007/s13143-025-00399-3:
@@ -22,7 +22,7 @@ papers:
     scopus_id: '85181212344'
     url: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85181212344&origin=inward
   10.1029/2024ea003989:
-    citations: 2
+    citations: 3
     scopus_id: '105007620269'
     url: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105007620269&origin=inward
   10.1109/tgrs.2026.3727154:
@@ -42,7 +42,7 @@ papers:
     scopus_id: '85153389763'
     url: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85153389763&origin=inward
   10.1175/mwr-d-17-0394.1:
-    citations: 39
+    citations: 40
     scopus_id: '85062151116'
     url: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85062151116&origin=inward
   10.1175/mwr-d-24-0075.1:
@@ -106,7 +106,7 @@ papers:
     scopus_id: '85208255645'
     url: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85208255645&origin=inward
   10.5194/amt-16-845-2023:
-    citations: 13
+    citations: 14
     scopus_id: '85148723464'
     url: https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85148723464&origin=inward
   10.5194/amt-18-6371-2025:
