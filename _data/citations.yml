@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-30'
+  last_updated: '2026-12-09'
 papers:
   XJq_DsgAAAAJ:-f6ydRqryjwC:
     citations: 17
@@ -78,7 +78,7 @@ papers:
     title: "A Satellite View of an Intense Snowfall in Madrid (Spain): The Storm \u2018Filomena\u2019in January 2021"
     year: '2021'
   XJq_DsgAAAAJ:NaGl4SEjCO4C:
-    citations: 14
+    citations: 15
     title: "Polarimetric Retrieval of Raindrop Size Distribution: Double\u2010Moment Normalization Approach and Machine Learning Techniques"
     year: '2024'
   XJq_DsgAAAAJ:O3NaXMp0MMsC:
@@ -94,7 +94,7 @@ papers:
     title: Effects of Prognostic Number Concentrations of Snow and Graupel on the Simulated Precipitation over the Korean Peninsula
     year: '2023'
   XJq_DsgAAAAJ:RYcK_YlVTxYC:
-    citations: 1
+    citations: 2
     title: Episode Analysis of the Habit and Phase Changes of Snow Crystals in the Wintertime Yeongdong Region
     year: '2024'
   XJq_DsgAAAAJ:Se3iqnhoufwC:
@@ -134,7 +134,7 @@ papers:
     title: "ICE-POP 2018 \uBBF8\uC138\uBB3C\uB9AC \uAD00\uCE21\uB9DD \uBC0F \uAD00\uCE21 \uACC4\uD68D"
     year: '2016'
   XJq_DsgAAAAJ:ZHo1McVdvXMC:
-    citations: 9
+    citations: 10
     title: 'Evaluation of Turbulent Energy Dissipation Rate Estimation from Doppler Lidar: Impact of Techniques and Scanning Strategies'
     year: '2025'
   XJq_DsgAAAAJ:_FxGoFyzp5QC:
@@ -166,7 +166,7 @@ papers:
     title: "The Challenges of Micro-Nowcasting and the Women\u2019s Slope Style Event at the PyeongChang 2018 Olympic Winter Games"
     year: '2023'
   XJq_DsgAAAAJ:cFHS6HbyZ2cC:
-    citations: 3
+    citations: 4
     title: Association between upstream conditions and the intensity of orographic precipitation in the main mountain ranges of South Korea
     year: '2025'
   XJq_DsgAAAAJ:d1gkVwhDpl0C:
@@ -278,7 +278,7 @@ papers:
     title: Simulation of wet snow during winter orographic precipitation using the Predicted Particle Properties (P3) microphysics scheme
     year: '2025'
   XJq_DsgAAAAJ:zA6iFVUQeVQC:
-    citations: 3
+    citations: 2
     title: Classification and Key Factors for the Snowfall over the Eastern Part of the Korean Peninsula
     year: '2025'
   XJq_DsgAAAAJ:zYLM7Y9cAGgC:
