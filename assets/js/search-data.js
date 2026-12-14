@@ -118,6 +118,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/20261016/";
+            },},{id: "news-excellence-award-at-the-2026-basic-science-undergraduate-research-conference",
+          title: 'Excellence Award at the 2026 Basic Science Undergraduate Research Conference 🏆',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/20261209/";
             },},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
